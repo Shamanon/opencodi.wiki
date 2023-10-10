@@ -24,15 +24,15 @@ I have disassembled the toy and found what hardware it is using:
 If I plug the robot into my Linux machine and run dmesg I get this error:
 
 
-`usb 3-3: new full-speed USB device number 60 using xhci_hcd`
+```usb 3-3: new full-speed USB device number 60 using xhci_hcd```
 
-`usb 3-3: Device not responding to setup address.`
+```usb 3-3: Device not responding to setup address.```
 
-`usb 3-3: Device not responding to setup address.`
+```usb 3-3: Device not responding to setup address.```
 
-`usb 3-3: device not accepting address 60, error -71`
+```usb 3-3: device not accepting address 60, error -71```
 
-`usb usb3-port3: unable to enumerate USB device`
+```usb usb3-port3: unable to enumerate USB device```
 
 
 The chip does not have a USB connection, only UART and there is no built in USB to Serial converter on the board. Some tracing has confirmed that the USB port does connect to the UART of the chip using a non standard USB wiring configuration.
