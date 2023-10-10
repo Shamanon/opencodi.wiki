@@ -13,23 +13,32 @@ Here's what I've got so far:
 I have disassembled the toy and found what hardware it is using:
 
 * Main processor: XR871ET - [Datasheets](https://github.com/XradioTech/xradiotech-wiki/wiki/Download#XR871) | [SDK](https://github.com/XradioTech/XR871SDK)
+
 * Audio processor: A101
+
 * Bluetooth(?): JL AS20AP24150
+
 * Storage: GD25Q64C - [Datasheet](https://www.gigadevice.com.cn/Public/Uploads/uploadfile/files/20220714/DS-00111-GD25Q64C-Rev3.2.pdf)
+
 
 If I plug the robot into my Linux machine and run dmesg I get this error:
 
 `
 usb 3-3: new full-speed USB device number 60 using xhci_hcd
+
 usb 3-3: Device not responding to setup address.
+
 usb 3-3: Device not responding to setup address.
+
 usb 3-3: device not accepting address 60, error -71
+
 usb usb3-port3: unable to enumerate USB device
 `
 
 The chip does not have a USB connection, only UART and there is no built in USB to Serial converter on the board. Some tracing has confirmed that the USB port does connect to the UART of the chip using a non standard USB wiring configuration.
 
 * USB Pin #3 connects to Pin #49 UART0_TX
+
 * USB Pin #4 connects to Pin #48 UART0_RX
 
 I have a USB to serial converter on the way (the one I have doesn't seem to be working) and found a male micro USB plug with all 5 pins available to make the connection interface. I will update this post when I make the custom plug.
@@ -37,6 +46,7 @@ I have a USB to serial converter on the way (the one I have doesn't seem to be w
 The USB pads on the back of the board connect to the JL AS20AP24150 chip.
 
 * DM pad connects to Pin #3
+
 * DP pad connects to Pin #4
 
 Connecting a USB cable to these pads according to the label produces the same error in the terminal as seen above. I need to find a datasheet on this chip to see if I will need to reprogram it and why there are these breakout pads.
