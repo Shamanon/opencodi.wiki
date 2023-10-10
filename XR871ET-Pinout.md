@@ -1,0 +1,1 @@
+![Pinnout](https://github.com/Shamanon/opencodi/blob/main/Pics/XR871ET_Pinnout.png)
