@@ -10,3 +10,4 @@ Motherboard images and ICs
 
 ![Bluetooth????](https://github.com/Shamanon/opencodi/blob/main/Pics/AS20AP.jpg)
 
+![SD Card](https://github.com/Shamanon/opencodi/blob/main/Pics/SD_Card.jpg)
