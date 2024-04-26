@@ -1,0 +1,1 @@
+Once connected to debug terminal you can get the Codi to create a hotspot by pressing the up/down arrow keys. Then you can connect to the hotspot and telnet to 192.168.51.1 port 12478. From there connect to wifi with `sen {"ssid":"Yourwifiname","password":"yourwifipass"}`
