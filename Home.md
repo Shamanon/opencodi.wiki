@@ -1,5 +1,7 @@
 My nephew got a Codi robot a few years back. The toy is pretty lame and definitely not worth the > $100 that my sister paid for it. We played with it for about 10 minutes and it never got used again. Today I pulled it off the shelf to start reverse engineering it in hopes that I could make it into something fun and useful. Perhaps the Reddit community can help me on my way!
 
+@fokcuk has made major progress, see: https://www.reddit.com/r/opencodi 
+
 Currently the robot only has the most basic functions as I can't even get my Codi Parent app set up (The software interface from Pillar used to configure the device) as I can't get past email verification. I have yet to get anything but an automated email response from Pillar Customer Service so I can't even get the unit working as originally intended. It is essentially a paperweight at this point.
 
 1. Coming up with a new firmware for this device is worth the time for a few reasons:
