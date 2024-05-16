@@ -57,8 +57,8 @@ Finally storage is handled by a GigaDevice 25Q64CS chip and a 4Gig SD card.
 
 Road-map:
 
-<strike>1. Acquire USB to Serial converter and create custom USB plug for reading/writing firmware to XR871 chip.</strike>
-Done, see: https://github.com/Shamanon/opencodi/wiki/Serial-Connection
+<strike>1. Acquire USB to Serial converter and create custom USB plug for reading/writing firmware to XR871 chip.</strike><br />
+<tab />Done, see: https://github.com/Shamanon/opencodi/wiki/Serial-Connection<br />
 2. Determine if existing firmware image can be de-compiled and edited or if a new FW will need to be written from scratch.
 3. Trace out all connections and create a detailed schematic of the motherboard.
 4. Create custom firmware. Can I make this thing run Linux?
